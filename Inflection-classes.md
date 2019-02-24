@@ -1,8 +1,8 @@
-This page contains information on the inflection classes implemented in `timur` so far.
+This page contains information on the `DMOR` (the original report is not available anymore, cf. [Fitschen 2004](http://www.ims.uni-stuttgart.de/forschung/ressourcen/lexika/IMSLex/fitschendiss.pdf) for more information) inflection classes implemented in `timur` so far.
 
 ##### Table of Contents  
 [Noun inflection](#ninfl)  
-[Verb inflection](#vinfl)
+[Verb inflection](#vinfl)  
 [Adjective inflection](#ainfl)
 
 <a name="ninfl"/>
