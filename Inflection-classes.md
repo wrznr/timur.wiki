@@ -93,39 +93,53 @@ This class represents regular inflection of verbs, e.g. *lernen*.
   <tr>
     <th>Person</th>
     <th>Stem</th>
-    <th>Indicative</th>
+    <th>Indicative pres.</th>
+    <th>Indicative imp.</th>
     <th>Subjunctive 1</th>
+    <th>Subjunctive 2</th>
   </tr>
   <tr>
     <td>1 Sg.</td>
     <td rowspan="6">lern</td>
     <td>e</td>
+    <td>te</td>
     <td>e</td>
+    <td>te</td>
   </tr>
   <tr>
     <td>2 Sg.</td>
     <td>st</td>
+    <td>test</td>
     <td>est</td>
+    <td>test</td>
   </tr>
   <tr>
     <td>3 Sg.</td>
     <td>t</td>
+    <td>te</td>
     <td>e</td>
+    <td>te</td>
   </tr>
   <tr>
     <td>1 Pl.</td>
     <td>en</td>
+    <td>ten</td>
     <td>en</td>
+    <td>ten</td>
   </tr>
   <tr>
     <td>2 Pl.</td>
     <td>t</td>
+    <td>tet</td>
     <td>et</td>
+    <td>tet</td>
   </tr>
   <tr>
     <td>3 Pl.</td>
     <td>en</td>
+    <td>ten</td>
     <td>en</td>
+    <td>ten</td>
   </tr>
 </table>
 
