@@ -85,6 +85,50 @@ Singulare tantum nouns with s genitive, e.g. *Abitur*.
 
 ## Verb inflection
 
+### VVReg
+
+This class represents regular inflection of verbs, e.g. *lernen*.
+
+<table>
+  <tr>
+    <th>Person</th>
+    <th>Stem</th>
+    <th>Indicative</th>
+    <th>Subjunctive 1</th>
+  </tr>
+  <tr>
+    <td>1 Sg.</td>
+    <td rowspan="6">lern</td>
+    <td>e</td>
+    <td>e</td>
+  </tr>
+  <tr>
+    <td>2 Sg.</td>
+    <td>st</td>
+    <td>est</td>
+  </tr>
+  <tr>
+    <td>3 Sg.</td>
+    <td>t</td>
+    <td>e</td>
+  </tr>
+  <tr>
+    <td>1 Pl.</td>
+    <td>en</td>
+    <td>en</td>
+  </tr>
+  <tr>
+    <td>2 Pl.</td>
+    <td>t</td>
+    <td>et</td>
+  </tr>
+  <tr>
+    <td>3 Pl.</td>
+    <td>en</td>
+    <td>en</td>
+  </tr>
+</table>
+
 <a name="ainfl"/>
 
 ## Adjective inflection
