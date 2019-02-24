@@ -1,5 +1,11 @@
 This page contains information on the inflection classes implemented in `timur` so far.
 
+##### Table of Contents  
+[Noun inflection](#ninfl)  
+[Verb inflection](#vinfl)
+
+<a name="ninfl"/>
+
 ## Noun inflection
 
 ### Feminine
@@ -38,6 +44,8 @@ Nouns with *e* umlaut plural and (e)s genitive, e.g. *Arzt*.
 | **Gen**    | *Arzts*, *Arztes* | *Ärzte* |
 | **Dat**    | *Arzt*, *Arzte* | *Ärzten* |
 | **Acc**    | *Arzt* | *Ärzte* |
+
+<a name="vinfl"/>
 
 ## Verb inflection
 
